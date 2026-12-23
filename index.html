@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELKOR VPN — Свобода без границ</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Arial,sans-serif;
+background:#070b14;color:white;
+}
+header{
+height:76px;padding:0 8%;
+display:flex;align-items:center;
+justify-content:space-between;
+border-bottom:1px solid #18253b;
+}
+.logo{font-size:25px;font-weight:800;letter-spacing:1px}
+.logo span{color:#259cff}
+nav a{color:#aab8cb;text-decoration:none;margin-left:25px}
+nav a:hover{color:#38aaff}
+.btn{
+display:inline-block;background:#168cff;
+color:white;padding:14px 23px;
+border-radius:9px;text-decoration:none;
+font-weight:bold;border:0;cursor:pointer;
+}
+.hero{
+min-height:570px;padding:100px 8%;
+display:flex;align-items:center;
+justify-content:space-between;gap:40px;
+background:radial-gradient(ellipse at 75% 45%,#102d55 0%,#070b14 55%);
+}
+.hero-text{max-width:570px}
+.tag{color:#48aaff;margin-bottom:20px}
+h1{font-size:55px;line-height:1.12;margin-bottom:22px}
+h1 span{color:#279dff}
+.hero p{color:#aab8cb;font-size:18px;line-height:1.7;margin-bottom:30px}
+.globe{
+width:260px;height:260px;border-radius:50%;
+border:2px solid #248fff;
+box-shadow:0 0 45px #168cff66,inset 0 0 40px #168cff55;
+display:flex;align-items:center;justify-content:center;
+font-size:105px;margin:auto;
+}
+section{padding:80px 8%;text-align:center}
+h2{font-size:36px;margin-bottom:15px}
+.subtitle{color:#94a5bc;margin-bottom:45px}
+.features,.plans{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:22px;margin-top:35px;
+}
+.card{
+background:#101a2b;border:1px solid #203653;
+padding:30px;border-radius:16px;text-align:left;
+}
+.card h3{margin:15px 0}
+.card p{color:#9eafc5;line-height:1.6}
+.symbol{font-size:32px}
+.price{font-size:32px;font-weight:bold;margin:20px 0}
+.price small{font-size:14px;color:#9eafc5}
+.card .btn{width:100%;text-align:center;margin-top:22px}
+.featured{border-color:#168cff;box-shadow:0 0 25px #168cff22}
+footer{
+padding:35px 8%;border-top:1px solid #203047;
+color:#8293aa;text-align:center;line-height:2;
+}
+@media(max-width:750px){
+nav{display:none}
+.hero{padding:70px 7%;flex-direction:column;text-align:center}
+h1{font-size:40px}
+.globe{width:190px;height:190px;font-size:75px}
+.features,.plans{grid-template-columns:1fr}
+section{padding:60px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">VELKOR <span>VPN</span></div>
+<nav>
+<a href="#features">Преимущества</a>
+<a href="#plans">Тарифы</a>
+<a href="#about">О сервисе</a>
+</nav>
+<a href="#plans" class="btn">Начать</a>
+</header>
+
+<main>
+<div class="hero">
+<div class="hero-text">
+<div class="tag">● ТВОЯ СВОБОДА В СЕТИ</div>
+<h1>Интернет без <span>границ</span></h1>
+<p>VELKOR VPN — новый взгляд на приватность, безопасность и свободу в интернете.</p>
+<a href="#plans" class="btn">Выбрать тариф →</a>
+</div>
+<div class="globe">🌐</div>
+</div>
+
+<section id="features">
+<h2>Почему VELKOR?</h2>
+<p class="subtitle">Технологии для комфортного интернета</p>
+<div class="features">
+<div class="card">
+<div class="symbol">🔒</div>
+<h3>Приватность</h3>
+<p>Защита интернет-соединения и внимание к конфиденциальности.</p>
+</div>
+<div class="card">
+<div class="symbol">⚡</div>
+<h3>Скорость</h3>
+<p>Ставим на первое место стабильность и удобство подключения.</p>
+</div>
+<div class="card">
+<div class="symbol">🌍</div>
+<h3>Серверы по миру</h3>
+<p>Планируем сеть серверов в разных странах.</p>
+</div>
+</div>
+</section>
+
+<section id="plans">
+<h2>Выбери свой тариф</h2>
+<p class="subtitle">Подписка VELKOR VPN</p>
+<div class="plans">
+<div class="card">
+<h3>Пробный</h3>
+<div class="price">0 ₽ <small>/ 30 дней</small></div>
+<p>Знакомство с VELKOR VPN.</p>
+<a href="#about" class="btn">Подробнее</a>
+</div>
+<div class="card featured">
+<h3>Месячный</h3>
+<div class="price">199 ₽ <small>/ месяц</small></div>
+<p>Доступ к сервису на 30 дней.</p>
+<a href="#about" class="btn">Выбрать</a>
+</div>
+<div class="card">
+<h3>Годовой</h3>
+<div class="price">1499 ₽ <small>/ год</small></div>
+<p>Подписка на 12 месяцев.</p>
+<a href="#about" class="btn">Выбрать</a>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2>VELKOR VPN</h2>
+<p class="subtitle">Твоя сеть. Твои правила. Твоя свобода.</p>
+<p style="color:#9eafc5">Сервис находится в разработке. Покупка подписок и выдача ключей пока недоступны.</p>
+</section>
+</main>
+
+<footer>
+<div class="logo">VELKOR <span>VPN</span></div>
+© 2026 VELKOR VPN. Все права защищены.
+</footer>
+</body>
+</html>
